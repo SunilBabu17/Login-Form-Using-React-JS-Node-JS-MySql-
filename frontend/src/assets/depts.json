@@ -1,0 +1,6 @@
+{
+    "HR": ["Talent Acquisition Specialist", "HR Manager", "HR Business Partner"],
+    "Finances": ["CFO", "Finance Manager", "Financial Analyst"],
+    "IT": ["Full-Stack Developer", "Front End Developer", "Back End Developer"],
+    "Sales": ["Account Executive", "Sales Manager", "Sales Consultant"]
+}
